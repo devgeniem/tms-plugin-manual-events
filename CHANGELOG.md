@@ -6,6 +6,12 @@ and this project adheres to [Semantic Versioning][semver].
 
 ## [Unreleased]
 
+## [1.3.6] - 2026-12-18
+
+### Fixed
+
+- Allow composer/installers ^2.4. Versions below 2.4.0 are affected by a security advisory (GHSA-cq4x-wmwc-7frq), so Composer refuses to install them.
+
 ## [1.3.5] - 2026-02-22
 
 - TMS-1244: Add a translation
